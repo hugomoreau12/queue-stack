@@ -1,0 +1,2 @@
+-- queue-stack — minimal Lua helper module
+-- Author: @hugomoreau12
